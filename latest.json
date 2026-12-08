@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "gusmaogabriels/optinpy",
-  "observed_at": "2026-12-07T20:49:50.427432+00:00",
+  "observed_at": "2026-12-08T19:34:54.124554+00:00",
   "stars": 49,
   "assets": [
     {
@@ -68,9 +68,9 @@
     "package": "optinpy",
     "source": "https://pypistats.org/api/packages/optinpy/overall?mirrors=false",
     "mirrors": "excluded",
-    "last_attempt_at": "2026-12-07T01:15:03.761841+00:00",
-    "fetched_at": "2026-12-07T01:15:03.761841+00:00",
-    "data_through": "2026-12-03",
+    "last_attempt_at": "2026-12-08T19:34:54.124554+00:00",
+    "fetched_at": "2026-12-08T19:34:54.124554+00:00",
+    "data_through": "2026-12-06",
     "daily": [
       {
         "date": "2026-09-15",
@@ -231,25 +231,29 @@
       {
         "date": "2026-12-03",
         "downloads": 3
+      },
+      {
+        "date": "2026-12-06",
+        "downloads": 3
       }
     ],
     "windows": {
       "1": {
-        "start_date": "2026-12-03",
-        "end_date": "2026-12-03",
+        "start_date": "2026-12-06",
+        "end_date": "2026-12-06",
         "reported_downloads": 3,
         "reported_days": 1
       },
       "7": {
-        "start_date": "2026-11-27",
-        "end_date": "2026-12-03",
-        "reported_downloads": 6,
+        "start_date": "2026-11-30",
+        "end_date": "2026-12-06",
+        "reported_downloads": 8,
         "reported_days": 3
       },
       "30": {
-        "start_date": "2026-11-04",
-        "end_date": "2026-12-03",
-        "reported_downloads": 19,
+        "start_date": "2026-11-07",
+        "end_date": "2026-12-06",
+        "reported_downloads": 21,
         "reported_days": 10
       }
     }
@@ -258,8 +262,8 @@
     "status": "not_collected"
   },
   "changes": {
-    "previous_observed_at": "2026-12-07T01:15:03.761841+00:00",
-    "current_observed_at": "2026-12-07T20:49:50.427432+00:00",
+    "previous_observed_at": "2026-12-07T20:49:50.427432+00:00",
+    "current_observed_at": "2026-12-08T19:34:54.124554+00:00",
     "assets": [
       {
         "asset_id": 564614421,
