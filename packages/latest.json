@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-12T00:34:47.342648+00:00",
+  "observed_at": "2026-12-12T23:09:43.506087+00:00",
   "packages": [
     {
       "id": "optinpy",
@@ -223,8 +223,8 @@
         "status": "available",
         "repository": "gusmaogabriels/optinpy",
         "source": "https://api.github.com/repos/gusmaogabriels/optinpy/releases",
-        "observed_at": "2026-12-12T00:34:47.342648+00:00",
-        "last_attempt_at": "2026-12-12T00:34:47.342648+00:00",
+        "observed_at": "2026-12-12T23:09:43.506087+00:00",
+        "last_attempt_at": "2026-12-12T23:09:43.506087+00:00",
         "assets": [
           {
             "asset_id": 564614421,
@@ -282,8 +282,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-11T00:16:46.308588+00:00",
-          "current_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "previous_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "current_observed_at": "2026-12-12T23:09:43.506087+00:00",
           "assets": [
             {
               "asset_id": 564614421,
@@ -605,8 +605,8 @@
         "status": "available",
         "repository": "gusmaogabriels/mkin4py",
         "source": "https://api.github.com/repos/gusmaogabriels/mkin4py/releases",
-        "observed_at": "2026-12-12T00:34:47.342648+00:00",
-        "last_attempt_at": "2026-12-12T00:34:47.342648+00:00",
+        "observed_at": "2026-12-12T23:09:43.506087+00:00",
+        "last_attempt_at": "2026-12-12T23:09:43.506087+00:00",
         "assets": [
           {
             "asset_id": 564838573,
@@ -664,8 +664,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-11T00:16:46.308588+00:00",
-          "current_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "previous_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "current_observed_at": "2026-12-12T23:09:43.506087+00:00",
           "assets": [
             {
               "asset_id": 564838573,
@@ -707,7 +707,7 @@
               "name": "mkin4py-2.0.0.tar.gz",
               "kind": "package",
               "status": "observed",
-              "download_increase": 1
+              "download_increase": 0
             }
           ],
           "removed_asset_ids": []
@@ -916,7 +916,7 @@
         "repository": "gusmaogabriels/xl2py",
         "source": "https://api.github.com/repos/gusmaogabriels/xl2py/releases",
         "observed_at": "2026-09-16T22:12:56.130860+00:00",
-        "last_attempt_at": "2026-12-12T00:34:47.342648+00:00",
+        "last_attempt_at": "2026-12-12T23:09:43.506087+00:00",
         "assets": [
           {
             "asset_id": 564866778,
@@ -1182,8 +1182,8 @@
         "status": "available",
         "repository": "gusmaogabriels/kinn",
         "source": "https://api.github.com/repos/gusmaogabriels/kinn/releases",
-        "observed_at": "2026-12-12T00:34:47.342648+00:00",
-        "last_attempt_at": "2026-12-12T00:34:47.342648+00:00",
+        "observed_at": "2026-12-12T23:09:43.506087+00:00",
+        "last_attempt_at": "2026-12-12T23:09:43.506087+00:00",
         "assets": [
           {
             "asset_id": 568043531,
@@ -1214,8 +1214,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-11T00:16:46.308588+00:00",
-          "current_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "previous_observed_at": "2026-12-12T00:34:47.342648+00:00",
+          "current_observed_at": "2026-12-12T23:09:43.506087+00:00",
           "assets": [
             {
               "asset_id": 568043531,
@@ -1229,7 +1229,7 @@
               "name": "kinnlib-1.0.tar.gz",
               "kind": "package",
               "status": "observed",
-              "download_increase": 1
+              "download_increase": 0
             },
             {
               "asset_id": 568043533,
