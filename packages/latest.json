@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-15T03:44:02.714146+00:00",
+  "observed_at": "2026-12-16T02:58:14.087202+00:00",
   "packages": [
     {
       "id": "optinpy",
@@ -11,9 +11,9 @@
         "package": "optinpy",
         "source": "https://pypistats.org/api/packages/optinpy/overall?mirrors=false",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
-        "data_through": "2026-12-13",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
+        "data_through": "2026-12-15",
         "daily": [
           {
             "date": "2026-09-15",
@@ -190,26 +190,30 @@
           {
             "date": "2026-12-13",
             "downloads": 1
+          },
+          {
+            "date": "2026-12-15",
+            "downloads": 1
           }
         ],
         "windows": {
           "1": {
-            "start_date": "2026-12-13",
-            "end_date": "2026-12-13",
+            "start_date": "2026-12-15",
+            "end_date": "2026-12-15",
             "reported_downloads": 1,
             "reported_days": 1
           },
           "7": {
-            "start_date": "2026-12-07",
-            "end_date": "2026-12-13",
-            "reported_downloads": 6,
+            "start_date": "2026-12-09",
+            "end_date": "2026-12-15",
+            "reported_downloads": 3,
             "reported_days": 3
           },
           "30": {
-            "start_date": "2026-11-14",
-            "end_date": "2026-12-13",
-            "reported_downloads": 19,
-            "reported_days": 10
+            "start_date": "2026-11-16",
+            "end_date": "2026-12-15",
+            "reported_downloads": 20,
+            "reported_days": 11
           }
         }
       },
@@ -218,12 +222,12 @@
         "package": "optinpy",
         "source": "https://pypistats.org/api/packages/optinpy/recent",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
         "counts": {
-          "last_day": 0,
-          "last_week": 6,
-          "last_month": 19
+          "last_day": 1,
+          "last_week": 3,
+          "last_month": 20
         },
         "scope": "Source-reported last day/week/month aggregates; exact period dates are not supplied by this endpoint."
       },
@@ -231,8 +235,8 @@
         "status": "available",
         "repository": "gusmaogabriels/optinpy",
         "source": "https://api.github.com/repos/gusmaogabriels/optinpy/releases",
-        "observed_at": "2026-12-15T03:44:02.714146+00:00",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
+        "observed_at": "2026-12-16T02:58:14.087202+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
         "assets": [
           {
             "asset_id": 564614421,
@@ -290,8 +294,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-13T22:54:47.995142+00:00",
-          "current_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "previous_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "current_observed_at": "2026-12-16T02:58:14.087202+00:00",
           "assets": [
             {
               "asset_id": 564614421,
@@ -349,9 +353,9 @@
         "package": "mkin4py",
         "source": "https://pypistats.org/api/packages/mkin4py/overall?mirrors=false",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
-        "data_through": "2026-12-13",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
+        "data_through": "2026-12-15",
         "daily": [
           {
             "date": "2026-06-18",
@@ -576,25 +580,29 @@
           {
             "date": "2026-12-13",
             "downloads": 1
+          },
+          {
+            "date": "2026-12-15",
+            "downloads": 3
           }
         ],
         "windows": {
           "1": {
-            "start_date": "2026-12-13",
-            "end_date": "2026-12-13",
-            "reported_downloads": 1,
+            "start_date": "2026-12-15",
+            "end_date": "2026-12-15",
+            "reported_downloads": 3,
             "reported_days": 1
           },
           "7": {
-            "start_date": "2026-12-07",
-            "end_date": "2026-12-13",
-            "reported_downloads": 5,
-            "reported_days": 3
+            "start_date": "2026-12-09",
+            "end_date": "2026-12-15",
+            "reported_downloads": 8,
+            "reported_days": 4
           },
           "30": {
-            "start_date": "2026-11-14",
-            "end_date": "2026-12-13",
-            "reported_downloads": 24,
+            "start_date": "2026-11-16",
+            "end_date": "2026-12-15",
+            "reported_downloads": 25,
             "reported_days": 15
           }
         }
@@ -604,12 +612,12 @@
         "package": "mkin4py",
         "source": "https://pypistats.org/api/packages/mkin4py/recent",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
         "counts": {
-          "last_day": 0,
-          "last_week": 5,
-          "last_month": 24
+          "last_day": 3,
+          "last_week": 8,
+          "last_month": 25
         },
         "scope": "Source-reported last day/week/month aggregates; exact period dates are not supplied by this endpoint."
       },
@@ -617,8 +625,8 @@
         "status": "available",
         "repository": "gusmaogabriels/mkin4py",
         "source": "https://api.github.com/repos/gusmaogabriels/mkin4py/releases",
-        "observed_at": "2026-12-15T03:44:02.714146+00:00",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
+        "observed_at": "2026-12-16T02:58:14.087202+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
         "assets": [
           {
             "asset_id": 564838573,
@@ -676,8 +684,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-13T22:54:47.995142+00:00",
-          "current_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "previous_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "current_observed_at": "2026-12-16T02:58:14.087202+00:00",
           "assets": [
             {
               "asset_id": 564838573,
@@ -735,9 +743,9 @@
         "package": "xl2py",
         "source": "https://pypistats.org/api/packages/xl2py/overall?mirrors=false",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
-        "data_through": "2026-12-14",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
+        "data_through": "2026-12-15",
         "daily": [
           {
             "date": "2026-06-20",
@@ -890,26 +898,30 @@
           {
             "date": "2026-12-14",
             "downloads": 2
+          },
+          {
+            "date": "2026-12-15",
+            "downloads": 2
           }
         ],
         "windows": {
           "1": {
-            "start_date": "2026-12-14",
-            "end_date": "2026-12-14",
+            "start_date": "2026-12-15",
+            "end_date": "2026-12-15",
             "reported_downloads": 2,
             "reported_days": 1
           },
           "7": {
-            "start_date": "2026-12-08",
-            "end_date": "2026-12-14",
-            "reported_downloads": 2,
-            "reported_days": 1
+            "start_date": "2026-12-09",
+            "end_date": "2026-12-15",
+            "reported_downloads": 4,
+            "reported_days": 2
           },
           "30": {
-            "start_date": "2026-11-15",
-            "end_date": "2026-12-14",
-            "reported_downloads": 11,
-            "reported_days": 9
+            "start_date": "2026-11-16",
+            "end_date": "2026-12-15",
+            "reported_downloads": 13,
+            "reported_days": 10
           }
         }
       },
@@ -918,12 +930,12 @@
         "package": "xl2py",
         "source": "https://pypistats.org/api/packages/xl2py/recent",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
         "counts": {
           "last_day": 2,
-          "last_week": 2,
-          "last_month": 11
+          "last_week": 4,
+          "last_month": 13
         },
         "scope": "Source-reported last day/week/month aggregates; exact period dates are not supplied by this endpoint."
       },
@@ -932,7 +944,7 @@
         "repository": "gusmaogabriels/xl2py",
         "source": "https://api.github.com/repos/gusmaogabriels/xl2py/releases",
         "observed_at": "2026-09-16T22:12:56.130860+00:00",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
         "assets": [
           {
             "asset_id": 564866778,
@@ -1002,8 +1014,8 @@
         "package": "kinnlib",
         "source": "https://pypistats.org/api/packages/kinnlib/overall?mirrors=false",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
         "data_through": "2026-12-11",
         "daily": [
           {
@@ -1189,11 +1201,11 @@
         "package": "kinnlib",
         "source": "https://pypistats.org/api/packages/kinnlib/recent",
         "mirrors": "excluded",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
-        "fetched_at": "2026-12-15T03:44:02.714146+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
+        "fetched_at": "2026-12-16T02:58:14.087202+00:00",
         "counts": {
           "last_day": 0,
-          "last_week": 4,
+          "last_week": 3,
           "last_month": 23
         },
         "scope": "Source-reported last day/week/month aggregates; exact period dates are not supplied by this endpoint."
@@ -1202,8 +1214,8 @@
         "status": "available",
         "repository": "gusmaogabriels/kinn",
         "source": "https://api.github.com/repos/gusmaogabriels/kinn/releases",
-        "observed_at": "2026-12-15T03:44:02.714146+00:00",
-        "last_attempt_at": "2026-12-15T03:44:02.714146+00:00",
+        "observed_at": "2026-12-16T02:58:14.087202+00:00",
+        "last_attempt_at": "2026-12-16T02:58:14.087202+00:00",
         "assets": [
           {
             "asset_id": 568043531,
@@ -1234,8 +1246,8 @@
           }
         ],
         "changes": {
-          "previous_observed_at": "2026-12-13T22:54:47.995142+00:00",
-          "current_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "previous_observed_at": "2026-12-15T03:44:02.714146+00:00",
+          "current_observed_at": "2026-12-16T02:58:14.087202+00:00",
           "assets": [
             {
               "asset_id": 568043531,
