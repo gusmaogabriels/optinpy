@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "gusmaogabriels/optinpy",
-  "observed_at": "2026-12-24T14:53:15.056704+00:00",
+  "observed_at": "2026-12-24T23:31:12.220148+00:00",
   "stars": 49,
   "assets": [
     {
@@ -298,8 +298,8 @@
     "status": "not_collected"
   },
   "changes": {
-    "previous_observed_at": "2026-12-23T23:44:24.116158+00:00",
-    "current_observed_at": "2026-12-24T14:53:15.056704+00:00",
+    "previous_observed_at": "2026-12-24T14:53:15.056704+00:00",
+    "current_observed_at": "2026-12-24T23:31:12.220148+00:00",
     "assets": [
       {
         "asset_id": 564614421,
