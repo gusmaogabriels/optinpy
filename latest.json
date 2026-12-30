@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "gusmaogabriels/optinpy",
-  "observed_at": "2026-12-29T15:49:33.205374+00:00",
+  "observed_at": "2026-12-30T00:45:49.655674+00:00",
   "stars": 49,
   "assets": [
     {
@@ -68,8 +68,8 @@
     "package": "optinpy",
     "source": "https://pypistats.org/api/packages/optinpy/overall?mirrors=false",
     "mirrors": "excluded",
-    "last_attempt_at": "2026-12-29T02:28:29.607150+00:00",
-    "fetched_at": "2026-12-29T02:28:29.607150+00:00",
+    "last_attempt_at": "2026-12-30T00:45:49.655674+00:00",
+    "fetched_at": "2026-12-30T00:45:49.655674+00:00",
     "data_through": "2026-12-27",
     "daily": [
       {
@@ -306,8 +306,8 @@
     "status": "not_collected"
   },
   "changes": {
-    "previous_observed_at": "2026-12-29T02:28:29.607150+00:00",
-    "current_observed_at": "2026-12-29T15:49:33.205374+00:00",
+    "previous_observed_at": "2026-12-29T15:49:33.205374+00:00",
+    "current_observed_at": "2026-12-30T00:45:49.655674+00:00",
     "assets": [
       {
         "asset_id": 564614421,
